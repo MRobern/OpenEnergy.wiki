@@ -22,8 +22,9 @@ Although in this application you can find five navigation buttons that are desig
 * Community
 * Market Info
 * Helps
-## About the Buttons Navigations
-### Sell.
+## How it works?
+### Sell Button .
+When you clik in Sell Button a new window is show you. In this Window you can find a database
 
 
 
